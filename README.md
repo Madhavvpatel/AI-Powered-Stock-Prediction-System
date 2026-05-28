@@ -1,2 +1,1 @@
-Predict stock price movements based on historical data using deep learning (LSTM) and statistical models (ARIMA).
-
+AI-Powered-Stock-Prediction-System is a web application that predicts stock prices using Machine Learning and Deep Learning techniques. The project uses LSTM and ARIMA models to analyze historical stock market data and forecast future price movements. Built with Flask, PyTorch, and Matplotlib, the system provides an interactive dashboard with stock prediction graphs, performance metrics, and data visualization for better market analysis.
